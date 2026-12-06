@@ -1,0 +1,84 @@
+[gd_scene format=3 uid="uid://v2uqmvj2xgpy"]
+
+[ext_resource type="Script" uid="uid://5kxhxrn7b3nw" path="res://playerscript.gd" id="1_3j5lm"]
+[ext_resource type="Texture2D" uid="uid://dfpydltoqj0fg" path="res://assets/idol.png" id="2_3j5lm"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_efpdg"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_u4p4d"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7khn4"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7xwe5"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n0v3o"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(32, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mwok8"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(64, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_641ry"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s4ay6"]
+atlas = ExtResource("2_3j5lm")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7khn4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_efpdg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_u4p4d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7khn4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7xwe5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n0v3o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mwok8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_641ry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s4ay6")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_13a1q"]
+radius = 6.3245554
+
+[node name="player" type="CharacterBody2D" unique_id=1469509987]
+position = Vector2(7, -8)
+script = ExtResource("1_3j5lm")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1810903731]
+position = Vector2(-1, -34)
+sprite_frames = SubResource("SpriteFrames_7khn4")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186984815]
+position = Vector2(-1, -33)
+shape = SubResource("CircleShape2D_13a1q")
